@@ -1,0 +1,6 @@
+{
+  "name": "3D Open World Adventure",
+  "description": "A complete low-poly 3D open world adventure game built in a single HTML file with Three.js CDN, featuring exploration, village, river bridge, combat, shop, day/night cycle, and 10 sequential missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
